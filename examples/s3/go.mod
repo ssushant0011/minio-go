@@ -1,8 +1,6 @@
 module github.com/minio/minio-go/examples/s3
 
-go 1.22
-
-toolchain go1.22.7
+go 1.24.0
 
 // Overridden by `replace` below, to point all versions at the local minio-go source, so version shouldn't matter here.
 require github.com/minio/minio-go/v7 v7.0.73
@@ -10,7 +8,7 @@ require github.com/minio/minio-go/v7 v7.0.73
 require (
 	github.com/cheggaaa/pb v1.0.29
 	github.com/minio/sio v0.3.0
-	golang.org/x/crypto v0.31.0
+	golang.org/x/crypto v0.45.0
 )
 
 require (
@@ -26,9 +24,9 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rivo/uniseg v0.4.4 // indirect
 	github.com/rs/xid v1.6.0 // indirect
-	golang.org/x/net v0.33.0 // indirect
-	golang.org/x/sys v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/text v0.31.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
